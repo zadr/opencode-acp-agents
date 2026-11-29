@@ -1,0 +1,29 @@
+{
+  "name": "opencode-acp-agents",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that connects to Agent Client Protocol agents and lets them drive OpenCode sessions.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "agent.ts",
+    "model.ts",
+    "sdk.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "2.12.0",
+    "@opencode/plugin": "2.0.32"
+  },
+  "devDependencies": {
+    "@ai-sdk/provider": "3.0.8",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
